@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: #ffffff;
+    color: #212529;
+}
+
+.container { max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.navbar {
+    background-color: #f8f9fa;
+    padding: 15px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.nav-container {
+    display: flex;  justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left {
+    display: flex;  align-items: center;
+    gap: 30px;
+}
+
+.brand {
+    font-size: 1.25rem;
+    font-weight: 500;   color: #212529;
+    text-decoration: none;
+}
+
+.nav-links  {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6c757d;
+    font-size: 0.95rem;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: #212529;
+}
+
+.cart-btn {
+    background-color: transparent;
+    border: 1px solid #212529;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.2s;
+}
+
+.cart-btn:hover {
+    background-color: #212529;
+    color: #ffffff;
+}
+
+.badge {
+    background-color: #212529;
+    color: #ffffff;
+    border-radius: 50%;
+    padding: 2px 7px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.cart-btn:hover .badge {
+    background-color: #ffffff;
+    color: #212529;
+}
+.hero {
+    background-color: #212529;
+    color: #ffffff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    color: #adb5bd;
+}
+.products-section {
+    padding: 60px 0;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    background-color: #fff;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.sale-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #212529;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+.card-img {
+    background-color: #dee2e6;
+    color: #6c757d;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+}
+
+.card-body {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-body h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: #212529;
+}
+
+.price {
+    color: #495057;
+    font-size: 0.95rem;
+}
+.footer {
+    background-color: #212529;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 0.9rem;
+}
+@media (max-width: 768px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    .nav-links {
+        display: none;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="nav-left">
+                <a href="#" class="brand">Site Name</a>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Shop ▾</a></li>
+                </ul>
+            </div>
+            <button class="cart-btn">
+                🛒 Cart <span class="badge">0</span>
+            </button>
+        </div>
+    </nav>
+<header class="hero">
+        <div class="container">
+            <h1>Shop in style</h1>
+            <p>With this shop hompeage template</p>
+        </div>
+    </header>
+     <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <div class="card">
+                    <div class="card-img">450 x 300</div>
+                    <div class="card-body">
+                        <h3>Fancy Product</h3>
+                        <p class="price">$80.00</p>
+                    </div>
+                </div>
+ <div class="card">
+                    <span class="sale-badge">Sale</span>
+                    <div class="card-img">450 x 300</div>
+                    <div class="card-body">
+                        <h3>Special Item</h3>
+                        <p class="price">$18.00</p>
+                    </div>
+                </div>
+  <div class="card">
+                    <span class="sale-badge">Sale</span>
+                    <div class="card-img">450 x 300</div>
+                    <div class="card-body">
+                        <h3>Sale Item</h3>
+                        <p class="price">$25.00</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">450 x 300</div>
+                    <div class="card-body">
+                        <h3>Popular Item</h3>
+                        <p class="price">$40.00</p>
+                    </div>
+                </div>
+<div class="card">
+                    <span class="sale-badge">Sale</span>
+                    <div class="card-img">450 x 300</div>
+                    <div class="card-body">
+                        <h3>Sale Item</h3>
+                        <p class="price">$25.00</p>
+                    </div>
+                </div>
+                 <div class="card">
+                    <div class="card-img">450 x 300</div>
+                    <div class="card-body">
+                        <h3>Fancy Product</h3>
+                        <p class="price">$120.00</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+<footer class="footer">
+        <div class="container">
+            <p>Copyright © Your Website 2023</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
